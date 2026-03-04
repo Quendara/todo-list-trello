@@ -13,7 +13,7 @@
     "react-router-dom": "^5.1.2",
     "rxjs": "^6.5.4",
     "styled-components": "5.0.0",
-    "underscore": "1.9.2"
+    "underscore": "1.13.8"
   },
   "scripts": {
     "start": "react-scripts start",
